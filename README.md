@@ -5,6 +5,7 @@
 <img width="758" height="142" alt="image" src="https://github.com/user-attachments/assets/12afbc1b-184b-401e-b82d-6f634f3c23c3" />
 
 # Блок-схемма
+<img width="461" height="616" alt="Lab_8_dz drawio" src="https://github.com/user-attachments/assets/7a9e4c64-0c2e-45d5-9b9f-4349f8bfd9c5" />
 
 
 # Реализация программы
